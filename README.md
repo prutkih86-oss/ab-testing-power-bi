@@ -345,6 +345,10 @@ Design principles include:
 ```text
 ab-testing-power-bi/
 ├── README.md
+├── notebooks/
+│   └── A_B_Testing_Statistical_Analysis.ipynb
+├── data/
+│   └── ab_test_significance_results.csv
 └── docs/
     └── images/
         ├── test1.png
@@ -353,9 +357,18 @@ ab-testing-power-bi/
         └── test4.png
 ```
 
+## Analytical Notebook & Data
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/prutkih86-oss/ab-testing-power-bi/blob/main/notebooks/A_B_Testing_Statistical_Analysis.ipynb)
+
+- [Statistical analysis notebook](notebooks/A_B_Testing_Statistical_Analysis.ipynb)
+- [Statistical analysis results (CSV)](data/ab_test_significance_results.csv)
+
+The CSV contains processed analytical results, not the original event dataset. Re-running the complete notebook requires access to the original input data.
+
 ## Power BI Project Availability
 
-The repository provides dashboard screenshots and project documentation.
+The repository provides dashboard screenshots, project documentation, the analytical notebook, and processed statistical results.
 
 The original Power BI project is not included in the public repository. An interactive demonstration can be provided upon request.
 
